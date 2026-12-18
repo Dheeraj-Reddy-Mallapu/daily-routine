@@ -1,0 +1,17 @@
+{
+  "name": "Daily Routine — Kinetic Exercise Coach",
+  "short_name": "Daily Routine",
+  "description": "Swipe-through daily workout guide with articulated motion demos, interval timers, and hands-free coaching.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111022",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
